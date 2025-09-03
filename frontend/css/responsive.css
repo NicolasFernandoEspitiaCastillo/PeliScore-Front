@@ -1,0 +1,67 @@
+/* ----- Responsive ----- */
+
+/* Móviles (hasta 600px) */
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav a {
+        margin: 0.5rem 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    main {
+        padding: 1rem;
+    }
+
+    .movie-grid {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .hero {
+        padding: 2rem 1rem;
+    }
+}
+
+/* Tablets (601px a 1024px) */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    form {
+        max-width: 350px;
+    }
+}
+
+/* Desktop (1025px en adelante) */
+@media screen and (min-width: 1025px) {
+    .movie-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    form {
+        max-width: 400px;
+    }
+}

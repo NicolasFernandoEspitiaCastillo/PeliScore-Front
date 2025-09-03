@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - PeliScore</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🎬 PeliScore</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="movies.html">Películas</a>
+      <a href="admin.html">Admin</a>
+      <a href="login.html">Login</a>
+      <a href="register.html" class="active">Registro</a>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+
+  <script src="js/menu.js"></script>
+
+  <main>
+    <h2>Registro</h2> 
+    <form id="registerForm">
+      <input type="text" id="registerUsername" placeholder="Usuario" required>
+      <input type="email" id="registerEmail" placeholder="Correo electrónico" required>
+      <input type="password" id="registerPassword" placeholder="Contraseña" required>
+      <button type="submit">Registrar</button>
+      <p id="registerError" class="error"></p>
+    </form>
+  </main>
+
+  <!-- 🔹 Importar como módulos -->
+  <script type="module" src="js/register.js"></script>
+</body>
+</html>

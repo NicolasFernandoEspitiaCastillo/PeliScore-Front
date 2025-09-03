@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🎬 PeliScore</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="movies.html">Películas</a>
+      <a href="admin.html" class="active">Admin</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Registro</a>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+
+  <script src="js/menu.js"></script>
+
+  <div class="container">
+    <h2>Administrar Películas</h2>
+    
+    <form id="movieForm">
+      <!-- campo oculto para saber si se edita -->
+      <input type="hidden" id="movieId">
+      
+      <input type="text" id="title" placeholder="Título" required>
+      <input type="text" id="genre" placeholder="Género" required>
+      <input type="number" id="year" placeholder="Año" required>
+      <button type="submit">Guardar</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Título</th>
+          <th>Género</th>
+          <th>Año</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="moviesTable">
+        <!-- Aquí se cargarán las películas -->
+      </tbody>
+    </table>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+
+</body>
+</html>
